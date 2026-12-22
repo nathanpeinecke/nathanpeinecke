@@ -1,16 +1,27 @@
-## Hi there 👋
+# Nathan Peinecke
 
-<!--
-**nathanpeinecke/nathanpeinecke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Project Manager | ERP & Digital Transformation | AI-assisted Software Development**
 
-Here are some ideas to get you started:
+Based in Hamburg, Germany.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About me
+
+I am an IT Project Manager focused on ERP systems, digital transformation and the practical application of artificial intelligence.
+
+My interests include structured project management, modular software architecture, local AI solutions and data privacy.
+
+I believe in combining established methodologies with emerging technologies to create practical, sustainable and user-focused solutions.
+
+## Professional focus
+
+- IT Project Management
+- ERP Systems & Business Processes
+- Requirements Management
+- Digital Transformation
+- AI-assisted Software Development
+- Local AI & Data Privacy
+- Quality Assurance & Documentation
+
+---
